@@ -1,0 +1,5 @@
+{
+  "name": "QUIZ",
+  "description": "An admin-configured image preference quiz for sorting participants into teams.",
+  "requestFramePermissions": []
+}
