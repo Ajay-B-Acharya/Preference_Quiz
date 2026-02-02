@@ -8,7 +8,7 @@ import { AdminDashboard } from './components/AdminViews';
 import { EntryForm, QuizTaker } from './components/ParticipantViews';
 import ShaderBackground from './components/ui/shader-background';
 
-const PASSWORD = "Adarsh@420";
+const PASSWORD = "Anishgay@420";
 
 const App: React.FC = () => {
   const { theme, setTheme } = useTheme();
